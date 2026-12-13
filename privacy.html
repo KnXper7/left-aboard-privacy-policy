@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eef6fd">
+  <title>Privacy policy | Left Aboard</title>
+  <meta name="description" content="What Left Aboard keeps about you: no accounts, no tracking, and what happens if you send a report or an email.">
+  <link rel="icon" href="img/icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="img/app-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top" id="top"></header>
+  <main class="wrap prose">
+    <p class="src-note" id="englishonly" hidden>This page is in English only.</p>
+    <h1>Privacy policy</h1>
+    <p class="lead">Last updated 13 December 2026. This covers the Left Aboard website, the installed web app and the Android app.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>No accounts and no sign-in.</li>
+      <li>No cookies, no adverts, no tracking and no analytics.</li>
+      <li>We do not keep a record of which ships you look up.</li>
+      <li>We only learn who you are if you choose to email us.</li>
+    </ul>
+
+    <h2>Checking a ship</h2>
+    <p>When you type an IMO number, the page asks our server about that ship, or reads a copy of the lists already saved on your phone. Our server does not write down which ships are looked up, and there is no database to keep that in.</p>
+    <p>Like every website, the company that hosts our server may keep standard technical logs for a short time, such as the network (IP) address a request came from. We do not use these to identify anyone.</p>
+
+    <h2>What is saved on your phone</h2>
+    <p>These stay on your own device. We cannot see them, and clearing the site's data in your browser removes them.</p>
+    <table>
+      <tr><th>What</th><th>Why</th></tr>
+      <tr><td>Your language choice</td><td>So the app opens in your language next time</td></tr>
+      <tr><td>A mark for each ship you have reported</td><td>So the report form is not shown to you twice for the same ship</td></tr>
+      <tr><td>Copies of the pages and the ship lists</td><td>So the app opens with a weak signal or none</td></tr>
+    </table>
+
+    <h2>Crew reports (the tick boxes)</h2>
+    <p>If you report a problem with a ship, you tick reasons from a fixed list. There is nowhere to type, so no names can be entered.</p>
+    <ul>
+      <li><b>What we keep:</b> for each ship, how many reports there are, how many times each reason was ticked, and the month of the latest report.</li>
+      <li><b>What we do not keep:</b> anything about who sent a report.</li>
+      <li><b>To limit misuse,</b> the server remembers the network (IP) address of a report for up to one day, in its working memory only. It is never written to disk, and it is forgotten after a day or when the server restarts.</li>
+    </ul>
+    <p>The counts are shown to everyone on that ship's page, marked as not verified.</p>
+
+    <h2>Emailing us</h2>
+    <p>"Email us about this ship" opens your own email app. Nothing is sent unless you press send.</p>
+    <ul>
+      <li>If you send it, we receive your email address and whatever you wrote, in our inbox, which is a Gmail account run by Google.</li>
+      <li>We use it only to read your report and, if needed, to reply to you.</li>
+      <li>We do not publish it, sell it or pass it to anyone else.</li>
+      <li>Please do not put other people's names or phone numbers in your email.</li>
+      <li>To have your email deleted, write to us at the address below and we will delete it.</li>
+    </ul>
+
+    <h2>Other websites</h2>
+    <p>The pages load nothing from other companies: no fonts, maps, adverts or trackers. Some buttons open official websites (DG Shipping, ITF, ISWAN, the ILO/IMO database). Those sites have their own privacy rules. "Share" uses your phone's own share menu.</p>
+
+    <h2>The Android app</h2>
+    <p>The app shows the same pages from files stored inside it. It asks for no phone permissions: no location, contacts, camera or files.</p>
+
+    <h2>Young people</h2>
+    <p>Left Aboard was built by students and can be used by anyone. Because it has no accounts and collects no personal details, this is the same for every age.</p>
+
+    <h2>Changes</h2>
+    <p>If what we keep changes, we will update this page and the date at the top.</p>
+
+    <h2>Contact</h2>
+    <p>Questions, or a request to delete an email you sent us: <a href="mailto:leftaboard999@gmail.com">leftaboard999@gmail.com</a></p>
+    <p class="src-note">Left Aboard is a student project for the Blind Spot hackathon by team Byte Bandits. This page describes what the project does; it is not legal advice.</p>
+  </main>
+  <script src="js/common.js"></script>
+  <script>
+    renderTop(document.getElementById('top'));
+    renderTabs('about');
+    if (LANG !== 'en') { const n = document.getElementById('englishonly'); n.textContent = T('This page is in English only.'); n.hidden = false; }
+  </script>
+</body>
+</html>
